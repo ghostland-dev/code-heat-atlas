@@ -3,7 +3,8 @@ import { toast } from "sonner";
 import { useState, useEffect, createContext, useContext, ReactNode } from "react";
 
 // GitHub OAuth configuration
-const GITHUB_CLIENT_ID = "Ov23li0znIUjOjqAVNgn"; // In production, consider using environment variables
+// OAuth client IDs are public; set VITE_GITHUB_CLIENT_ID to use your own GitHub OAuth app.
+const GITHUB_CLIENT_ID = import.meta.env.VITE_GITHUB_CLIENT_ID ?? "Ov23li0znIUjOjqAVNgn";
 const GITHUB_REDIRECT_URI = window.location.origin;
 const GITHUB_SCOPE = "repo,user";
 

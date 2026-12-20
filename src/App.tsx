@@ -2,7 +2,7 @@
 import { Toaster as SonnerToaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { BrowserRouter, HashRouter, Routes, Route, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Index from "./pages/Index";
 import Dashboard from "./pages/Dashboard";
@@ -47,16 +47,20 @@ const AppRoutes = () => {
 
 const queryClient = new QueryClient();
 
+// On a static host under a sub-path (the GitHub Pages demo), use hash URLs so
+// deep links survive a page reload. Everywhere else, use normal URLs.
+const Router = import.meta.env.BASE_URL === "/" ? BrowserRouter : HashRouter;
+
 const App = () => {
   return (
     <QueryClientProvider client={queryClient}>
       <LocalAuthProvider>
-        <BrowserRouter>
+        <Router>
           <TooltipProvider>
             <AppRoutes />
             <SonnerToaster />
           </TooltipProvider>
-        </BrowserRouter>
+        </Router>
       </LocalAuthProvider>
     </QueryClientProvider>
   );
