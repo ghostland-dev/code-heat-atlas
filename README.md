@@ -9,7 +9,8 @@
 
 Visualise code complexity and technical-debt hotspots in 3D. Each directory of a repository becomes a block in a Three.js scene: **size** shows how much code it holds, **colour** shows how complex it is. Dashboards, reports and project views sit around the 3D atlas.
 
-**Live demo:** https://ghostland-dev.github.io/code-heat-atlas/demo/ · **Documentation:** https://ghostland-dev.github.io/code-heat-atlas/
+- **Live demo:** https://ghostland-dev.github.io/code-heat-atlas/demo/
+- **Documentation:** https://ghostland-dev.github.io/code-heat-atlas/
 
 > **Status: UI prototype.** The interface is complete, but metrics come from sample data in `src/utils/mockData.ts`. Connecting a real analysis engine is on the [roadmap](https://ghostland-dev.github.io/code-heat-atlas/roadmap/).
 
@@ -58,4 +59,6 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 **Ismail Mouyahada**, Software Engineer and DevSecOps
-[GitHub](https://github.com/ghostland-dev) · [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/) · [Website](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
